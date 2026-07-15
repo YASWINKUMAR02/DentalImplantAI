@@ -1,0 +1,23 @@
+# ============================================================
+# AI Dental Implant Planning System - Phase 1
+# Requirements File
+# ============================================================
+
+# Core Deep Learning & Computer Vision
+ultralytics>=8.3.0          # YOLOv11 support
+opencv-python>=4.9.0        # Image processing
+numpy>=1.26.0               # Numerical computing
+Pillow>=10.3.0              # Image I/O
+
+# Data Handling
+pandas>=2.2.0               # Tabular data & reports
+
+# Web Application
+streamlit>=1.35.0           # Frontend dashboard
+
+# PDF Report Generation
+reportlab>=4.1.0            # PDF generation
+
+# Utilities
+PyYAML>=6.0.1               # YAML config parsing
+tqdm>=4.66.0                # Progress bars
